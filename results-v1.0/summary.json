@@ -1,0 +1,1123 @@
+{
+  "cases": 320,
+  "scored_at": "2026-12-08T14:44:27+00:00",
+  "baseline": "Qwen3.8-27B",
+  "pass_marks": {
+    "valid_rate": 0.98,
+    "median_s": 10.0,
+    "p95_s": 20.0,
+    "max_gap_points": 2.0
+  },
+  "models": {
+    "Gemma-4-E2B-IT": {
+      "answers": 960,
+      "failed_calls": 0,
+      "valid_rate": 0.96875,
+      "field_accuracy": 0.9247159090909091,
+      "exact_match_rate": 0.58125,
+      "per_field": {
+        "intent": 0.865625,
+        "booking_ref": 0.96875,
+        "customer_name": 0.928125,
+        "service_date": 0.765625,
+        "time_window": 0.96875,
+        "from_address": 0.96875,
+        "to_address": 0.96875,
+        "volume_m3": 0.96875,
+        "delay_minutes": 0.95,
+        "phone": 0.940625,
+        "needs_human": 0.878125
+      },
+      "per_language": {
+        "en": 0.984848484848485,
+        "fi": 0.9047359825802939,
+        "sv": 0.8917748917748917
+      },
+      "per_intent": {
+        "address_change": 0.9477272727272726,
+        "cancellation": 0.9931818181818183,
+        "complaint": 0.975,
+        "delay": 0.9022727272727272,
+        "new_booking": 0.7477272727272727,
+        "quote_request": 0.9045454545454545,
+        "reschedule": 0.9818181818181818,
+        "status_question": 0.9454545454545454
+      },
+      "median_s": 2.4930000000000003,
+      "p95_s": 2.997,
+      "consistency": 1.0,
+      "sample_errors": [
+        {
+          "case_id": "c0002",
+          "run": 1,
+          "wrong": [
+            "service_date",
+            "delay_minutes",
+            "needs_human"
+          ]
+        },
+        {
+          "case_id": "c0002",
+          "run": 2,
+          "wrong": [
+            "service_date",
+            "delay_minutes",
+            "needs_human"
+          ]
+        },
+        {
+          "case_id": "c0002",
+          "run": 3,
+          "wrong": [
+            "service_date",
+            "delay_minutes",
+            "needs_human"
+          ]
+        },
+        {
+          "case_id": "c0006",
+          "run": 1,
+          "wrong": [
+            "customer_name"
+          ]
+        },
+        {
+          "case_id": "c0006",
+          "run": 2,
+          "wrong": [
+            "customer_name"
+          ]
+        },
+        {
+          "case_id": "c0006",
+          "run": 3,
+          "wrong": [
+            "customer_name"
+          ]
+        },
+        {
+          "case_id": "c0017",
+          "run": 1,
+          "wrong": [
+            "phone"
+          ]
+        },
+        {
+          "case_id": "c0017",
+          "run": 2,
+          "wrong": [
+            "phone"
+          ]
+        },
+        {
+          "case_id": "c0017",
+          "run": 3,
+          "wrong": [
+            "phone"
+          ]
+        },
+        {
+          "case_id": "c0020",
+          "run": 1,
+          "wrong": [
+            "phone",
+            "needs_human"
+          ]
+        },
+        {
+          "case_id": "c0020",
+          "run": 2,
+          "wrong": [
+            "phone",
+            "needs_human"
+          ]
+        },
+        {
+          "case_id": "c0020",
+          "run": 3,
+          "wrong": [
+            "phone",
+            "needs_human"
+          ]
+        },
+        {
+          "case_id": "c0023",
+          "run": 1,
+          "wrong": [
+            "service_date"
+          ]
+        },
+        {
+          "case_id": "c0023",
+          "run": 2,
+          "wrong": [
+            "service_date"
+          ]
+        },
+        {
+          "case_id": "c0023",
+          "run": 3,
+          "wrong": [
+            "service_date"
+          ]
+        },
+        {
+          "case_id": "c0028",
+          "run": 1,
+          "wrong": [
+            "service_date"
+          ]
+        },
+        {
+          "case_id": "c0028",
+          "run": 2,
+          "wrong": [
+            "service_date"
+          ]
+        },
+        {
+          "case_id": "c0028",
+          "run": 3,
+          "wrong": [
+            "service_date"
+          ]
+        },
+        {
+          "case_id": "c0030",
+          "run": 1,
+          "wrong": [
+            "needs_human"
+          ]
+        },
+        {
+          "case_id": "c0030",
+          "run": 2,
+          "wrong": [
+            "needs_human"
+          ]
+        },
+        {
+          "case_id": "c0030",
+          "run": 3,
+          "wrong": [
+            "needs_human"
+          ]
+        },
+        {
+          "case_id": "c0031",
+          "run": 1,
+          "wrong": [
+            "service_date",
+            "delay_minutes",
+            "needs_human"
+          ]
+        },
+        {
+          "case_id": "c0031",
+          "run": 2,
+          "wrong": [
+            "service_date",
+            "delay_minutes",
+            "needs_human"
+          ]
+        },
+        {
+          "case_id": "c0031",
+          "run": 3,
+          "wrong": [
+            "service_date",
+            "delay_minutes",
+            "needs_human"
+          ]
+        },
+        {
+          "case_id": "c0034",
+          "run": 1,
+          "wrong": [
+            "intent",
+            "service_date"
+          ]
+        },
+        {
+          "case_id": "c0034",
+          "run": 2,
+          "wrong": [
+            "intent",
+            "service_date"
+          ]
+        },
+        {
+          "case_id": "c0034",
+          "run": 3,
+          "wrong": [
+            "intent",
+            "service_date"
+          ]
+        },
+        {
+          "case_id": "c0039",
+          "run": 1,
+          "wrong": [
+            "service_date"
+          ]
+        },
+        {
+          "case_id": "c0039",
+          "run": 2,
+          "wrong": [
+            "service_date"
+          ]
+        },
+        {
+          "case_id": "c0039",
+          "run": 3,
+          "wrong": [
+            "service_date"
+          ]
+        },
+        {
+          "case_id": "c0041",
+          "run": 1,
+          "wrong": [
+            "service_date"
+          ]
+        },
+        {
+          "case_id": "c0041",
+          "run": 2,
+          "wrong": [
+            "service_date"
+          ]
+        },
+        {
+          "case_id": "c0041",
+          "run": 3,
+          "wrong": [
+            "service_date"
+          ]
+        },
+        {
+          "case_id": "c0047",
+          "run": 1,
+          "wrong": [
+            "intent",
+            "service_date"
+          ]
+        },
+        {
+          "case_id": "c0047",
+          "run": 2,
+          "wrong": [
+            "intent",
+            "service_date"
+          ]
+        },
+        {
+          "case_id": "c0047",
+          "run": 3,
+          "wrong": [
+            "intent",
+            "service_date"
+          ]
+        },
+        {
+          "case_id": "c0049",
+          "run": 1,
+          "wrong": [
+            "intent"
+          ]
+        },
+        {
+          "case_id": "c0049",
+          "run": 2,
+          "wrong": [
+            "intent"
+          ]
+        },
+        {
+          "case_id": "c0049",
+          "run": 3,
+          "wrong": [
+            "intent"
+          ]
+        },
+        {
+          "case_id": "c0053",
+          "run": 1,
+          "wrong": [
+            "customer_name"
+          ]
+        }
+      ],
+      "verdict": {
+        "checks": {
+          "valid_rate": false,
+          "median_s": true,
+          "p95_s": true,
+          "within_2_points": false
+        },
+        "pass": false
+      }
+    },
+    "Gemma-4-E4B-IT": {
+      "answers": 960,
+      "failed_calls": 0,
+      "valid_rate": 1.0,
+      "field_accuracy": 0.9815340909090909,
+      "exact_match_rate": 0.8125,
+      "per_field": {
+        "intent": 0.9875,
+        "booking_ref": 1.0,
+        "customer_name": 0.96875,
+        "service_date": 0.959375,
+        "time_window": 1.0,
+        "from_address": 0.996875,
+        "to_address": 0.99375,
+        "volume_m3": 1.0,
+        "delay_minutes": 1.0,
+        "phone": 0.9625,
+        "needs_human": 0.928125
+      },
+      "per_language": {
+        "en": 0.9949494949494949,
+        "fi": 0.9820359281437125,
+        "sv": 0.961038961038961
+      },
+      "per_intent": {
+        "address_change": 0.9704545454545455,
+        "cancellation": 1.0,
+        "complaint": 1.0,
+        "delay": 0.9772727272727272,
+        "new_booking": 0.9681818181818183,
+        "quote_request": 0.9818181818181818,
+        "reschedule": 0.9931818181818183,
+        "status_question": 0.9613636363636363
+      },
+      "median_s": 2.467,
+      "p95_s": 3.079,
+      "consistency": 1.0,
+      "sample_errors": [
+        {
+          "case_id": "c0013",
+          "run": 1,
+          "wrong": [
+            "customer_name"
+          ]
+        },
+        {
+          "case_id": "c0013",
+          "run": 2,
+          "wrong": [
+            "customer_name"
+          ]
+        },
+        {
+          "case_id": "c0013",
+          "run": 3,
+          "wrong": [
+            "customer_name"
+          ]
+        },
+        {
+          "case_id": "c0016",
+          "run": 1,
+          "wrong": [
+            "customer_name"
+          ]
+        },
+        {
+          "case_id": "c0016",
+          "run": 2,
+          "wrong": [
+            "customer_name"
+          ]
+        },
+        {
+          "case_id": "c0016",
+          "run": 3,
+          "wrong": [
+            "customer_name"
+          ]
+        },
+        {
+          "case_id": "c0020",
+          "run": 1,
+          "wrong": [
+            "phone",
+            "needs_human"
+          ]
+        },
+        {
+          "case_id": "c0020",
+          "run": 2,
+          "wrong": [
+            "phone",
+            "needs_human"
+          ]
+        },
+        {
+          "case_id": "c0020",
+          "run": 3,
+          "wrong": [
+            "phone",
+            "needs_human"
+          ]
+        },
+        {
+          "case_id": "c0029",
+          "run": 1,
+          "wrong": [
+            "customer_name"
+          ]
+        },
+        {
+          "case_id": "c0029",
+          "run": 2,
+          "wrong": [
+            "customer_name"
+          ]
+        },
+        {
+          "case_id": "c0029",
+          "run": 3,
+          "wrong": [
+            "customer_name"
+          ]
+        },
+        {
+          "case_id": "c0030",
+          "run": 1,
+          "wrong": [
+            "needs_human"
+          ]
+        },
+        {
+          "case_id": "c0030",
+          "run": 2,
+          "wrong": [
+            "needs_human"
+          ]
+        },
+        {
+          "case_id": "c0030",
+          "run": 3,
+          "wrong": [
+            "needs_human"
+          ]
+        },
+        {
+          "case_id": "c0031",
+          "run": 1,
+          "wrong": [
+            "needs_human"
+          ]
+        },
+        {
+          "case_id": "c0031",
+          "run": 2,
+          "wrong": [
+            "needs_human"
+          ]
+        },
+        {
+          "case_id": "c0031",
+          "run": 3,
+          "wrong": [
+            "needs_human"
+          ]
+        },
+        {
+          "case_id": "c0039",
+          "run": 1,
+          "wrong": [
+            "needs_human"
+          ]
+        },
+        {
+          "case_id": "c0039",
+          "run": 2,
+          "wrong": [
+            "needs_human"
+          ]
+        },
+        {
+          "case_id": "c0039",
+          "run": 3,
+          "wrong": [
+            "needs_human"
+          ]
+        },
+        {
+          "case_id": "c0053",
+          "run": 1,
+          "wrong": [
+            "customer_name"
+          ]
+        },
+        {
+          "case_id": "c0053",
+          "run": 2,
+          "wrong": [
+            "customer_name"
+          ]
+        },
+        {
+          "case_id": "c0053",
+          "run": 3,
+          "wrong": [
+            "customer_name"
+          ]
+        },
+        {
+          "case_id": "c0056",
+          "run": 1,
+          "wrong": [
+            "needs_human"
+          ]
+        },
+        {
+          "case_id": "c0056",
+          "run": 2,
+          "wrong": [
+            "needs_human"
+          ]
+        },
+        {
+          "case_id": "c0056",
+          "run": 3,
+          "wrong": [
+            "needs_human"
+          ]
+        },
+        {
+          "case_id": "c0071",
+          "run": 1,
+          "wrong": [
+            "needs_human"
+          ]
+        },
+        {
+          "case_id": "c0071",
+          "run": 2,
+          "wrong": [
+            "needs_human"
+          ]
+        },
+        {
+          "case_id": "c0071",
+          "run": 3,
+          "wrong": [
+            "needs_human"
+          ]
+        },
+        {
+          "case_id": "c0074",
+          "run": 1,
+          "wrong": [
+            "service_date"
+          ]
+        },
+        {
+          "case_id": "c0074",
+          "run": 2,
+          "wrong": [
+            "service_date"
+          ]
+        },
+        {
+          "case_id": "c0074",
+          "run": 3,
+          "wrong": [
+            "service_date"
+          ]
+        },
+        {
+          "case_id": "c0075",
+          "run": 1,
+          "wrong": [
+            "phone"
+          ]
+        },
+        {
+          "case_id": "c0075",
+          "run": 2,
+          "wrong": [
+            "phone"
+          ]
+        },
+        {
+          "case_id": "c0075",
+          "run": 3,
+          "wrong": [
+            "phone"
+          ]
+        },
+        {
+          "case_id": "c0082",
+          "run": 1,
+          "wrong": [
+            "intent"
+          ]
+        },
+        {
+          "case_id": "c0082",
+          "run": 2,
+          "wrong": [
+            "intent"
+          ]
+        },
+        {
+          "case_id": "c0082",
+          "run": 3,
+          "wrong": [
+            "intent"
+          ]
+        },
+        {
+          "case_id": "c0087",
+          "run": 1,
+          "wrong": [
+            "from_address",
+            "phone"
+          ]
+        }
+      ],
+      "verdict": {
+        "checks": {
+          "valid_rate": true,
+          "median_s": true,
+          "p95_s": true,
+          "within_2_points": true
+        },
+        "pass": true
+      }
+    },
+    "Mistral-Small-3.2-24B-Instruct-2506": {
+      "answers": 960,
+      "failed_calls": 0,
+      "valid_rate": 1.0,
+      "field_accuracy": 0.9887310606060606,
+      "exact_match_rate": 0.8760416666666667,
+      "per_field": {
+        "intent": 1.0,
+        "booking_ref": 1.0,
+        "customer_name": 0.9395833333333333,
+        "service_date": 0.9427083333333334,
+        "time_window": 1.0,
+        "from_address": 1.0,
+        "to_address": 1.0,
+        "volume_m3": 1.0,
+        "delay_minutes": 1.0,
+        "phone": 1.0,
+        "needs_human": 0.99375
+      },
+      "per_language": {
+        "en": 0.984848484848485,
+        "fi": 0.9909272364362185,
+        "sv": 0.9884559884559885
+      },
+      "per_intent": {
+        "address_change": 0.9727272727272727,
+        "cancellation": 0.9931818181818183,
+        "complaint": 0.9931818181818183,
+        "delay": 0.9954545454545455,
+        "new_booking": 0.9765151515151516,
+        "quote_request": 0.9909090909090909,
+        "reschedule": 0.9901515151515151,
+        "status_question": 0.9977272727272728
+      },
+      "median_s": 2.1195000000000004,
+      "p95_s": 3.085,
+      "consistency": 0.9875,
+      "sample_errors": [
+        {
+          "case_id": "c0023",
+          "run": 1,
+          "wrong": [
+            "service_date"
+          ]
+        },
+        {
+          "case_id": "c0023",
+          "run": 2,
+          "wrong": [
+            "service_date"
+          ]
+        },
+        {
+          "case_id": "c0023",
+          "run": 3,
+          "wrong": [
+            "service_date"
+          ]
+        },
+        {
+          "case_id": "c0041",
+          "run": 1,
+          "wrong": [
+            "service_date"
+          ]
+        },
+        {
+          "case_id": "c0041",
+          "run": 2,
+          "wrong": [
+            "service_date"
+          ]
+        },
+        {
+          "case_id": "c0041",
+          "run": 3,
+          "wrong": [
+            "service_date"
+          ]
+        },
+        {
+          "case_id": "c0059",
+          "run": 1,
+          "wrong": [
+            "customer_name"
+          ]
+        },
+        {
+          "case_id": "c0059",
+          "run": 2,
+          "wrong": [
+            "customer_name"
+          ]
+        },
+        {
+          "case_id": "c0059",
+          "run": 3,
+          "wrong": [
+            "customer_name"
+          ]
+        },
+        {
+          "case_id": "c0064",
+          "run": 1,
+          "wrong": [
+            "customer_name"
+          ]
+        },
+        {
+          "case_id": "c0064",
+          "run": 2,
+          "wrong": [
+            "customer_name"
+          ]
+        },
+        {
+          "case_id": "c0064",
+          "run": 3,
+          "wrong": [
+            "customer_name"
+          ]
+        },
+        {
+          "case_id": "c0069",
+          "run": 1,
+          "wrong": [
+            "customer_name"
+          ]
+        },
+        {
+          "case_id": "c0069",
+          "run": 2,
+          "wrong": [
+            "customer_name"
+          ]
+        },
+        {
+          "case_id": "c0069",
+          "run": 3,
+          "wrong": [
+            "customer_name"
+          ]
+        },
+        {
+          "case_id": "c0074",
+          "run": 1,
+          "wrong": [
+            "service_date"
+          ]
+        },
+        {
+          "case_id": "c0074",
+          "run": 2,
+          "wrong": [
+            "service_date"
+          ]
+        },
+        {
+          "case_id": "c0074",
+          "run": 3,
+          "wrong": [
+            "service_date"
+          ]
+        },
+        {
+          "case_id": "c0078",
+          "run": 1,
+          "wrong": [
+            "needs_human"
+          ]
+        },
+        {
+          "case_id": "c0078",
+          "run": 2,
+          "wrong": [
+            "needs_human"
+          ]
+        },
+        {
+          "case_id": "c0078",
+          "run": 3,
+          "wrong": [
+            "needs_human"
+          ]
+        },
+        {
+          "case_id": "c0097",
+          "run": 1,
+          "wrong": [
+            "customer_name"
+          ]
+        },
+        {
+          "case_id": "c0097",
+          "run": 2,
+          "wrong": [
+            "customer_name"
+          ]
+        },
+        {
+          "case_id": "c0097",
+          "run": 3,
+          "wrong": [
+            "customer_name"
+          ]
+        },
+        {
+          "case_id": "c0100",
+          "run": 1,
+          "wrong": [
+            "customer_name"
+          ]
+        },
+        {
+          "case_id": "c0100",
+          "run": 2,
+          "wrong": [
+            "customer_name"
+          ]
+        },
+        {
+          "case_id": "c0100",
+          "run": 3,
+          "wrong": [
+            "customer_name"
+          ]
+        },
+        {
+          "case_id": "c0108",
+          "run": 1,
+          "wrong": [
+            "service_date"
+          ]
+        },
+        {
+          "case_id": "c0108",
+          "run": 2,
+          "wrong": [
+            "service_date"
+          ]
+        },
+        {
+          "case_id": "c0108",
+          "run": 3,
+          "wrong": [
+            "service_date"
+          ]
+        },
+        {
+          "case_id": "c0109",
+          "run": 1,
+          "wrong": [
+            "customer_name"
+          ]
+        },
+        {
+          "case_id": "c0109",
+          "run": 2,
+          "wrong": [
+            "customer_name"
+          ]
+        },
+        {
+          "case_id": "c0109",
+          "run": 3,
+          "wrong": [
+            "customer_name"
+          ]
+        },
+        {
+          "case_id": "c0138",
+          "run": 1,
+          "wrong": [
+            "service_date"
+          ]
+        },
+        {
+          "case_id": "c0138",
+          "run": 2,
+          "wrong": [
+            "service_date"
+          ]
+        },
+        {
+          "case_id": "c0138",
+          "run": 3,
+          "wrong": [
+            "service_date"
+          ]
+        },
+        {
+          "case_id": "c0159",
+          "run": 1,
+          "wrong": [
+            "customer_name"
+          ]
+        },
+        {
+          "case_id": "c0159",
+          "run": 2,
+          "wrong": [
+            "customer_name"
+          ]
+        },
+        {
+          "case_id": "c0159",
+          "run": 3,
+          "wrong": [
+            "customer_name"
+          ]
+        },
+        {
+          "case_id": "c0166",
+          "run": 1,
+          "wrong": [
+            "service_date"
+          ]
+        }
+      ],
+      "verdict": {
+        "checks": {
+          "valid_rate": true,
+          "median_s": true,
+          "p95_s": true,
+          "within_2_points": true
+        },
+        "pass": true
+      }
+    },
+    "Qwen3.8-27B": {
+      "answers": 960,
+      "failed_calls": 0,
+      "valid_rate": 1.0,
+      "field_accuracy": 0.9993371212121213,
+      "exact_match_rate": 0.9927083333333333,
+      "per_field": {
+        "intent": 1.0,
+        "booking_ref": 1.0,
+        "customer_name": 1.0,
+        "service_date": 0.9989583333333333,
+        "time_window": 1.0,
+        "from_address": 0.996875,
+        "to_address": 0.996875,
+        "volume_m3": 1.0,
+        "delay_minutes": 1.0,
+        "phone": 1.0,
+        "needs_human": 1.0
+      },
+      "per_language": {
+        "en": 1.0,
+        "fi": 1.0,
+        "sv": 0.9966329966329966
+      },
+      "per_intent": {
+        "address_change": 0.996969696969697,
+        "cancellation": 1.0,
+        "complaint": 1.0,
+        "delay": 1.0,
+        "new_booking": 0.9977272727272728,
+        "quote_request": 1.0,
+        "reschedule": 1.0,
+        "status_question": 1.0
+      },
+      "median_s": 7.958,
+      "p95_s": 14.108,
+      "consistency": 0.996875,
+      "sample_errors": [
+        {
+          "case_id": "c0082",
+          "run": 2,
+          "wrong": [
+            "service_date"
+          ]
+        },
+        {
+          "case_id": "c0087",
+          "run": 1,
+          "wrong": [
+            "from_address"
+          ]
+        },
+        {
+          "case_id": "c0087",
+          "run": 2,
+          "wrong": [
+            "from_address"
+          ]
+        },
+        {
+          "case_id": "c0087",
+          "run": 3,
+          "wrong": [
+            "from_address"
+          ]
+        },
+        {
+          "case_id": "c0316",
+          "run": 1,
+          "wrong": [
+            "to_address"
+          ]
+        },
+        {
+          "case_id": "c0316",
+          "run": 2,
+          "wrong": [
+            "to_address"
+          ]
+        },
+        {
+          "case_id": "c0316",
+          "run": 3,
+          "wrong": [
+            "to_address"
+          ]
+        }
+      ],
+      "verdict": {
+        "checks": {
+          "valid_rate": true,
+          "median_s": true,
+          "p95_s": true,
+          "within_2_points": true
+        },
+        "pass": true
+      }
+    }
+  }
+}

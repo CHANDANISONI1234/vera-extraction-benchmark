@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/CHANDANISONI1234/vera-extraction-benchmark/schema/extraction.schema.json",
+  "title": "VERA logistics message extraction",
+  "description": "The facts a model extracts from one message to a moving and logistics company. Every key is required; null means the message does not say.",
+  "type": "object",
+  "required": ["intent", "booking_ref", "customer_name", "service_date", "time_window", "from_address", "to_address", "volume_m3", "delay_minutes", "phone", "needs_human"],
+  "properties": {
+    "intent": {"enum": ["new_booking", "reschedule", "cancellation", "delay", "address_change", "quote_request", "complaint", "status_question"]},
+    "booking_ref": {"type": ["string", "null"], "description": "BK- and digits, e.g. BK-48213"},
+    "customer_name": {"type": ["string", "null"]},
+    "service_date": {"type": ["string", "null"], "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
+    "time_window": {
+      "oneOf": [
+        {"type": "null"},
+        {
+          "type": "object",
+          "required": ["start", "end"],
+          "properties": {
+            "start": {"type": "string", "pattern": "^\\d{1,2}:\\d{2}$"},
+            "end": {"type": ["string", "null"], "pattern": "^\\d{1,2}:\\d{2}$"}
+          }
+        }
+      ]
+    },
+    "from_address": {"type": ["string", "null"], "description": "pickup address as written"},
+    "to_address": {"type": ["string", "null"], "description": "delivery address as written"},
+    "volume_m3": {"type": ["number", "null"]},
+    "delay_minutes": {"type": ["integer", "null"]},
+    "phone": {"type": ["string", "null"], "description": "international format, e.g. +358401234567"},
+    "needs_human": {"type": "boolean", "description": "damage or complaint, a delay of 120 minutes or more, or a request to be called back"}
+  }
+}

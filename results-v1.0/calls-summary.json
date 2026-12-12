@@ -1,0 +1,26 @@
+{
+  "calls": 3865,
+  "answered": 3865,
+  "rate_limited": 0,
+  "other_errors": 0,
+  "answered_by_day": {
+    "2026-12-08": 3865
+  },
+  "answered_by_model": {
+    "Mistral-Small-3.2-24B-Instruct-2506": 966,
+    "Qwen3.8-27B": 966,
+    "Gemma-4-E4B-IT": 966,
+    "Gemma-4-E2B-IT": 966,
+    "-": 1
+  },
+  "answered_by_purpose": {
+    "benchmark": 3840,
+    "smoke": 20,
+    "tool_check": 4,
+    "list_models": 1
+  },
+  "tokens": {
+    "prompt": 2127932,
+    "completion": 741250
+  }
+}
